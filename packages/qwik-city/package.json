@@ -38,14 +38,14 @@
   },
   "homepage": "https://github.com/honojs/middleware",
   "peerDependencies": {
-    "@builder.io/qwik": "^1.2.0",
-    "@builder.io/qwik-city": "^1.2.0",
+    "@builder.io/qwik": "^1.19.1",
+    "@builder.io/qwik-city": "^1.19.2",
     "hono": "^3.1.5"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.17.4",
-    "@builder.io/qwik": "^1.2.0",
-    "@builder.io/qwik-city": "^1.2.0",
+    "@builder.io/qwik": "^1.19.1",
+    "@builder.io/qwik-city": "^1.19.2",
     "publint": "^0.3.9",
     "tsup": "^8.4.0",
     "typescript": "^5.8.2"
